@@ -193,6 +193,11 @@ body.map-page {
   border-radius: 12px;
 }
 
+/* Respetar el atributo hidden de la imagen */
+#info-image[hidden] {
+  display: none !important;
+}
+
 .work-status {
   padding: 10px;
   background: #f5eff9;
