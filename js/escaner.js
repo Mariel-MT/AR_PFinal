@@ -256,13 +256,20 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         form.remove();
 
-        if (index === 4) {
-          const finalMessage = document.createElement("p");
-          finalMessage.textContent =
-            "✧ ¡Insignia desbloqueada: Explorador del Arte!";
+        
+if (index === 4) {
+  const finalMessage = document.createElement("p");
+  finalMessage.textContent =
+    "✧ ¡Insignia desbloqueada: Explorador del Arte!";
 
-          missionPanel.append(finalMessage);
-        }
+  const badgeImage = document.createElement("img");
+  badgeImage.src = "img/insignia.png";
+  badgeImage.alt = "Insignia Explorador del Arte";
+  badgeImage.className = "final-badge";
+
+  missionPanel.append(finalMessage, badgeImage);
+}
+
 
       } else {
 
